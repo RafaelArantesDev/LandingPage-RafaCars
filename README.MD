@@ -68,6 +68,7 @@ cd LandingPage-RafaCars
         ├── fundocabecalho.png
         ├── imgFormulario.jpg
         └── [imagens dos veículos...]
+```     
 
 ---
 
