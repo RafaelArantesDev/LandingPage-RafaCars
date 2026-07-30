@@ -1,6 +1,6 @@
 # 🏎️ RafaCars Imports
 
-Uma landing page moderna, elegante e responsiva voltada para uma concessionária de supercarros e veículos importados de alto luxo.
+Uma landing page moderna, elegante e responsiva voltada para uma <span translate="no">concessionária</span> de supercarros e veículos importados de alto luxo.
 
 > 📚 **Projeto Acadêmico & Pessoal:** Este projeto foi desenvolvido com fins de estudo e prática de desenvolvimento web front-end, focando em estruturação semântica, estilização avançada e boas práticas de UI/UX.
 
